@@ -82,20 +82,6 @@ Halaman Gift TikTok berisi nama, harga koin, dan gambar gift. Daftar awal ada di
 - Nama dan harga awal: TikTools (https://tik.tools), CC BY 4.0.
 - Gambar milik TikTok, dimuat dari server TikTok saat dipakai dan tidak disertakan di aplikasi.
 
-## Yang dipelajari dari IndoFinity 1.3.12
-
-IndoFinity adalah aplikasi Electron yang memuat fitur dari web. Pola yang diambil: satu link per overlay, halaman pratinjau di samping pengaturan, aturan "kejadian lalu aksi", dan simulator. Tidak ada kode atau gambar yang disalin.
-
-| IndoFinity | Komidi |
-| --- | --- |
-| Pusat Interaksi | Aksi otomatis: tulisan, suara, bacakan, konfeti, ganti game, timer |
-| Game Eliminasi | 37 game |
-| Baca Komentar, Soundboard | Suara |
-| Voting, Giveaway Bot, Spin Roulette, Subathon, Win/Lose | Alat siaran |
-| Leaderboard, Chat, Goals | Overlay |
-| Simulator | Latihan |
-| Keystroke, OBS, Minecraft, donasi, YouTube Music, lelang | Tidak dibuat |
-
 ## Untuk pengembang
 
 - `./kemas.sh` membangun `dist/Komidi.app` dan `dist/Komidi.dmg`.
