@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Komidi</title><link rel="stylesheet" href="/app/app.css"><script>document.documentElement.dataset.tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'</script></head>
+<body>
+<aside id="nav"><div class="brand"><img src="/app/logo.svg" alt=""><b>Komidi</b></div><nav></nav><button id="live"></button></aside>
+<main id="page" tabindex="-1"></main>
+<section id="stage" aria-label="Layar siaran"><header><h2 id="now"></h2><p id="screen"></p></header><div class="phone"><iframe id="prev" title="Pratinjau game" src="/main?preview=1"></iframe><span id="chatzone">Area chat TikTok</span></div><div class="ctl"></div></section>
+<div id="toast" role="status"></div><dialog id="dlg"></dialog>
+<script type="module" src="/app/app.js"></script></body></html>

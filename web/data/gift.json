@@ -1,0 +1,528 @@
+{
+"sumber": "Nama dan harga: TikTools (https://tik.tools), CC BY 4.0, 2026-12-19. Gambar: dibaca dari server TikTok saat dipakai.",
+"gifts": [
+{
+"id": 5269,
+"name": "TikTok",
+"coins": 1,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/802a21ae29f9fae5abe3693de9f874bd~tplv-obj.webp"
+},
+{
+"id": 5284,
+"name": "Kiss",
+"coins": 150,
+"img": ""
+},
+{
+"id": 5333,
+"name": "Coffee",
+"coins": 1,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/02492214b9bd50fee2d69fd0d089c025.png~tplv-obj.webp"
+},
+{
+"id": 5465,
+"name": "Mishka Bear",
+"coins": 100,
+"img": ""
+},
+{
+"id": 5478,
+"name": "Castle Fantasy",
+"coins": 20000,
+"img": ""
+},
+{
+"id": 5487,
+"name": "Finger Heart",
+"coins": 5,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/a4c4dc437fd3a6632aba149769491f49.png~tplv-obj.webp"
+},
+{
+"id": 5509,
+"name": "Sunglasses",
+"coins": 199,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/08af67ab13a8053269bf539fd27f3873.png~tplv-obj.webp"
+},
+{
+"id": 5556,
+"name": "Diamond Crown",
+"coins": 1499,
+"img": ""
+},
+{
+"id": 5585,
+"name": "Confetti",
+"coins": 100,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/cb4e11b3834e149f08e1cdcc93870b26~tplv-obj.webp"
+},
+{
+"id": 5586,
+"name": "Hearts",
+"coins": 199,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/934b5a10dee8376df5870a61d2ea5cb6.png~tplv-obj.webp"
+},
+{
+"id": 5587,
+"name": "Gold Mine",
+"coins": 1000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/58cbff1bd592ae4365a450c4bf767f3a.png~tplv-obj.webp"
+},
+{
+"id": 5655,
+"name": "Rose",
+"coins": 1,
+"img": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/eba3a9bb85c33e017f3648eaf88d7189~tplv-obj.png"
+},
+{
+"id": 5658,
+"name": "Perfume",
+"coins": 20,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/20b8f61246c7b6032777bb81bf4ee055~tplv-obj.webp"
+},
+{
+"id": 5659,
+"name": "Paper Crane",
+"coins": 99,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/0f158a08f7886189cdabf496e8a07c21~tplv-obj.webp"
+},
+{
+"id": 5660,
+"name": "Hand Heart",
+"coins": 100,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/6cd022271dc4669d182cad856384870f~tplv-obj.webp"
+},
+{
+"id": 5680,
+"name": "Disco ball",
+"coins": 1000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/8d0cb854bbe8eeea654f3f9c353c5cf0~tplv-obj.png"
+},
+{
+"id": 5731,
+"name": "Coral",
+"coins": 499,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/d4faa402c32bf4f92bee654b2663d9f1~tplv-obj.webp"
+},
+{
+"id": 5757,
+"name": "Ice cream",
+"coins": 5,
+"img": ""
+},
+{
+"id": 5767,
+"name": "Private Jet",
+"coins": 4888,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/921c6084acaa2339792052058cbd3fd3~tplv-obj.webp"
+},
+{
+"id": 5827,
+"name": "Ice Cream Cone",
+"coins": 1,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/968820bc85e274713c795a6aef3f7c67~tplv-obj.webp"
+},
+{
+"id": 5843,
+"name": "Campfire",
+"coins": 388,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/e280eb1b7fe92b4efe612d98064d5a2d~tplv-obj.png"
+},
+{
+"id": 5879,
+"name": "Doughnut",
+"coins": 30,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/4e7ad6bdf0a1d860c538f38026d4e812~tplv-obj.webp"
+},
+{
+"id": 5897,
+"name": "Swan",
+"coins": 699,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/97a26919dbf6afe262c97e22a83f4bf1~tplv-obj.webp"
+},
+{
+"id": 5978,
+"name": "Train",
+"coins": 899,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/4227ed71f2c494b554f9cbe2147d4899~tplv-obj.webp"
+},
+{
+"id": 6007,
+"name": "Boxing Gloves",
+"coins": 299,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/9f8bd92363c400c284179f6719b6ba9c~tplv-obj.webp"
+},
+{
+"id": 6031,
+"name": "Gaming Chair",
+"coins": 1200,
+"img": ""
+},
+{
+"id": 6052,
+"name": "Gamepad",
+"coins": 10,
+"img": ""
+},
+{
+"id": 6064,
+"name": "GG",
+"coins": 1,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/3f02fa9594bd1495ff4e8aa5ae265eef~tplv-obj.webp"
+},
+{
+"id": 6089,
+"name": "Sports Car",
+"coins": 7000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/e7ce188da898772f18aaffe49a7bd7db~tplv-obj.webp"
+},
+{
+"id": 6090,
+"name": "Fireworks",
+"coins": 1088,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/9494c8a0bc5c03521ef65368e59cc2b8~tplv-obj.webp"
+},
+{
+"id": 6093,
+"name": "Football",
+"coins": 1,
+"img": ""
+},
+{
+"id": 6097,
+"name": "Little Crown",
+"coins": 99,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/cf3db11b94a975417043b53401d0afe1~tplv-obj.webp"
+},
+{
+"id": 6104,
+"name": "Cap",
+"coins": 99,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/6c2ab2da19249ea570a2ece5e3377f04~tplv-obj.webp"
+},
+{
+"id": 6149,
+"name": "Interstellar",
+"coins": 10000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/8520d47b59c202a4534c1560a355ae06~tplv-obj.webp"
+},
+{
+"id": 6199,
+"name": "Email Message",
+"coins": 1000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/c959df6dbffd6f07849d22d2c3c07861~tplv-obj.webp"
+},
+{
+"id": 6233,
+"name": "Travel with You",
+"coins": 999,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/753098e5a8f45afa965b73616c04cf89~tplv-obj.webp"
+},
+{
+"id": 6267,
+"name": "Corgi",
+"coins": 299,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/148eef0884fdb12058d1c6897d1e02b9~tplv-obj.webp"
+},
+{
+"id": 6369,
+"name": "Lion",
+"coins": 29999,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/4fb89af2082a290b37d704e20f4fe729~tplv-obj.webp"
+},
+{
+"id": 6427,
+"name": "Hat and Mustache",
+"coins": 99,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/2f1e4f3f5c728ffbfa35705b480fdc92~tplv-obj.webp"
+},
+{
+"id": 6437,
+"name": "Garland Headpiece",
+"coins": 199,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/bdbdd8aeb2b69c173a3ef666e63310f3~tplv-obj.webp"
+},
+{
+"id": 6563,
+"name": "Meteor Shower",
+"coins": 3000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/71883933511237f7eaa1bf8cd12ed575~tplv-obj.webp"
+},
+{
+"id": 6564,
+"name": "Indoor Fan",
+"coins": 199,
+"img": ""
+},
+{
+"id": 6646,
+"name": "Leon the Kitten",
+"coins": 4888,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/a7748baba012c9e2d98a30dce7cc5a27~tplv-obj.webp"
+},
+{
+"id": 6671,
+"name": "Love You",
+"coins": 199,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/134e51c00f46e01976399883ca4e4798~tplv-obj.webp"
+},
+{
+"id": 6781,
+"name": "Watermelon Love",
+"coins": 1000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/1d1650cd9bb0e39d72a6e759525ffe59~tplv-obj.webp"
+},
+{
+"id": 6820,
+"name": "Whale diving",
+"coins": 2150,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/46fa70966d8e931497f5289060f9a794~tplv-obj.webp"
+},
+{
+"id": 6842,
+"name": "Gerry the Giraffe",
+"coins": 1000,
+"img": ""
+},
+{
+"id": 7168,
+"name": "Money Gun",
+"coins": 500,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/e0589e95a2b41970f0f30f6202f5fce6~tplv-obj.webp"
+},
+{
+"id": 7319,
+"name": "Phoenix",
+"coins": 25999,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/ef248375c4167d70c1642731c732c982~tplv-obj.webp"
+},
+{
+"id": 7467,
+"name": "Chasing the Dream",
+"coins": 1500,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/1ea8dbb805466c4ced19f29e9590040f~tplv-obj.webp"
+},
+{
+"id": 7610,
+"name": "Dragon Flame",
+"coins": 26999,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/89b4d1d93c1cc614e3a0903ac7a94e0c~tplv-obj.webp"
+},
+{
+"id": 7823,
+"name": "Leon and Lion",
+"coins": 34000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/a291aedacf27d22c3fd2d83575d2bee9~tplv-obj.webp"
+},
+{
+"id": 7842,
+"name": "Ice Cube",
+"coins": 1,
+"img": ""
+},
+{
+"id": 7894,
+"name": "Cherry Blossoms",
+"coins": 1500,
+"img": ""
+},
+{
+"id": 7895,
+"name": "Gamer Cyber Mask",
+"coins": 399,
+"img": ""
+},
+{
+"id": 7934,
+"name": "Heart Me",
+"coins": 1,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/d56945782445b0b8c8658ed44f894c7b~tplv-obj.webp"
+},
+{
+"id": 7963,
+"name": "Diamond Tree",
+"coins": 1088,
+"img": ""
+},
+{
+"id": 8260,
+"name": "Elephant trunk",
+"coins": 299,
+"img": ""
+},
+{
+"id": 8327,
+"name": "Flower Flight",
+"coins": 399,
+"img": ""
+},
+{
+"id": 8469,
+"name": "Wolf",
+"coins": 5500,
+"img": ""
+},
+{
+"id": 8582,
+"name": "TikTok Stars",
+"coins": 39999,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/b1667c891ed39fd68ba7252fff7a1e7c~tplv-obj.webp"
+},
+{
+"id": 8600,
+"name": "Sending positivity",
+"coins": 199,
+"img": ""
+},
+{
+"id": 8648,
+"name": "Window Basket",
+"coins": 500,
+"img": ""
+},
+{
+"id": 8708,
+"name": "Diamond Flight",
+"coins": 18000,
+"img": ""
+},
+{
+"id": 8914,
+"name": "Forever Rosa",
+"coins": 399,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/resource/863e7947bc793f694acbe970d70440a1.png~tplv-obj.webp"
+},
+{
+"id": 9072,
+"name": "TikTok Universe",
+"coins": 44999,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/8f471afbcebfda3841a6cc515e381f58~tplv-obj.webp"
+},
+{
+"id": 9466,
+"name": "Amusement Park",
+"coins": 17000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/resource/12ecc01c2984c5d85bb508e80103a3cb.png~tplv-obj.webp"
+},
+{
+"id": 9541,
+"name": "Squirrel",
+"coins": 1,
+"img": ""
+},
+{
+"id": 9843,
+"name": "Yacht",
+"coins": 20000,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/resource/e69e2626f6ff43d1c1f2b8ae5ea42514.png~tplv-obj.webp"
+},
+{
+"id": 10588,
+"name": "Diamond Gun",
+"coins": 5000,
+"img": ""
+},
+{
+"id": 11046,
+"name": "Galaxy",
+"coins": 1000,
+"img": ""
+},
+{
+"id": 11179,
+"name": "Naughty Chicken",
+"coins": 299,
+"img": ""
+},
+{
+"id": 11180,
+"name": "Love Painting",
+"coins": 99,
+"img": ""
+},
+{
+"id": 12580,
+"name": "Panda Hug",
+"coins": 499,
+"img": ""
+},
+{
+"id": 13776,
+"name": "Capybara",
+"coins": 30,
+"img": ""
+},
+{
+"id": 13937,
+"name": "Love Surprise",
+"coins": 4999,
+"img": ""
+},
+{
+"id": 14753,
+"name": "Magic Potion",
+"coins": 499,
+"img": "https://p19-webcast.tiktokcdn.com/img/maliva/webcast-va/e055625e9239df7e833702c768e033d2~tplv-obj.png"
+},
+{
+"id": 14754,
+"name": "The Magic Lamp",
+"coins": 1000,
+"img": ""
+},
+{
+"id": 16026,
+"name": "Airship",
+"coins": 1999,
+"img": ""
+},
+{
+"id": 16728,
+"name": "Daisies",
+"coins": 1,
+"img": ""
+},
+{
+"id": 17167,
+"name": "Air Dancer",
+"coins": 300,
+"img": ""
+},
+{
+"id": 55685,
+"name": "Record Player",
+"coins": 600,
+"img": ""
+},
+{
+"id": 58843,
+"name": "Take a Drive",
+"coins": 1200,
+"img": ""
+},
+{
+"id": 263473,
+"name": "Brat",
+"coins": 1,
+"img": ""
+},
+{
+"id": 1033576,
+"name": "Ruby red",
+"coins": 88,
+"img": ""
+},
+{
+"id": 1297820,
+"name": "Sakura Train",
+"coins": 3999,
+"img": ""
+},
+{
+"id": 1399643,
+"name": "Cotton the Seal",
+"coins": 399,
+"img": ""
+}
+],
+"stiker": []
+}

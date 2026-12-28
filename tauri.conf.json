@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Komidi",
+  "version": "2.7.0",
+  "identifier": "id.komidi.arcade",
+  "build": { "frontendDist": "web/shell" },
+  "app": { "windows": [], "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'" } },
+  "bundle": { "active": true, "icon": ["icons/icon.png", "icons/icon.icns"] }
+}

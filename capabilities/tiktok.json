@@ -1,0 +1,8 @@
+{
+  "identifier": "tiktok",
+  "description": "Halaman TikTok hanya boleh memanggil satu perintah: menyerahkan data live yang diterimanya.",
+  "local": false,
+  "windows": ["tiktok"],
+  "remote": { "urls": ["https://www.tiktok.com/*"] },
+  "permissions": ["allow-live-data"]
+}

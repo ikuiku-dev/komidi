@@ -1,0 +1,14 @@
+// Panggung three.js bersama: satu mesin untuk semua game 3D, digambar ke kanvas tersendiri lalu ditempel ke panggung 2D.
+import * as A from './art.js'; let T = null, R = null, rusak = false, janji = null, env = null;
+export const muat = () => (janji ??= import('../vendor/three.js').then((t) => { const cv = document.createElement('canvas'); R = new t.WebGLRenderer({ canvas: cv, alpha: true, antialias: true, powerPreference: 'high-performance' }); R.setClearColor(0, 0); R.toneMapping = t.ACESFilmicToneMapping; R.toneMappingExposure = 1.05; const pm = new t.PMREMGenerator(R); env = pm.fromScene(new t.RoomEnvironment(), 0.04).texture; cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); rusak = true; }); cv.addEventListener('webglcontextrestored', () => { rusak = false; }); T = t; return t; }).catch((e) => { rusak = true; console.warn('3D tidak tersedia:', e?.message); return null; }));
+/** f, vy, tinggi sama dengan kamera Blender di tools/seni/adegan.py, jadi benda 3D menempel tepat di gambar latar. */
+export function panggung(f, vy, tinggi, X = -60, Y = -130, W = 1200, H = 1010) {
+  const o = { siap: false, W, H, kotak: { X, Y, W, H }, T: null, hapus: [], tutup() { for (const g of o.hapus) g.dispose?.(); o.scene?.traverse((m) => { m.geometry?.dispose(); (Array.isArray(m.material) ? m.material : [m.material]).forEach((x) => { x?.map?.dispose(); x?.dispose(); }); }); o.siap = false; o.mati = true; } };
+  o.mulai = (bangun) => { muat().then((t) => { if (!t || o.mati) return; o.T = t; o.scene = new t.Scene(); o.scene.environment = env; o.scene.environmentIntensity = 0.55; const full = 4000; o.cam = new t.PerspectiveCamera((2 * Math.atan(full / 2 / f) * 180) / Math.PI, 1, 0.1, 80); o.cam.position.set(0, tinggi, 0); o.cam.setViewOffset(full, full, X - 540 + full / 2, Y - vy + full / 2, W, H); o.cam.updateProjectionMatrix(); try { bangun(t, o.scene); o.siap = true; } catch (e) { console.error(e); } }); };
+  o.gambar = (c, k) => { if (!o.siap || rusak || !R) return false; const { X, Y, W, H } = o.kotak; R.toneMapping = o.polos ? T.NoToneMapping : T.ACESFilmicToneMapping; R.shadowMap.enabled = !!o.bayang; R.shadowMap.type = T.PCFShadowMap; const q = Math.min(1.5, Math.max(0.35, k)), w = Math.round(W * q), h = Math.round(H * q); if (R.domElement.width !== w || R.domElement.height !== h) R.setSize(w, h, false); R.render(o.scene, o.cam); c.drawImage(R.domElement, X, Y, W, H); return true; };
+  /** Titik dunia (x kanan, y atas, z menjauh dari kamera) ke koordinat panggung. */
+  o.titik = (x, y, z) => [540 + (f * x) / z, vy + (f * (tinggi - y)) / z, f / z];
+  return o;
+}
+/** Gambar latar dan isi memakai skala yang sama, supaya tetap pas di layar lebar. */
+export function skalakan(c, v, isi) { const s = A.skala(v); c.save(); c.translate(540, 460); c.scale(s, s); c.translate(-540, -460); isi(s); c.restore(); }
